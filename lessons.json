@@ -1,0 +1,830 @@
+[
+ {
+  "date": "2026-12-15",
+  "title": "从投标担保到合同授标",
+  "cards": [
+   [
+    "bid security",
+    "bɪd sɪˈkjʊərəti",
+    "投标担保",
+    "submit a bid security",
+    "The bid security must remain valid.",
+    "投标担保须保持有效。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "bidder",
+    "ˈbɪdə",
+    "投标人",
+    "an eligible bidder",
+    "Each bidder may submit one offer.",
+    "每位投标人可提交一份报价。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "employer",
+    "ɪmˈplɔɪə",
+    "业主；发包人",
+    "the employer’s approval",
+    "The employer will provide site access.",
+    "业主将提供现场通行条件。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "procurement",
+    "prəˈkjʊəmənt",
+    "采购；招采",
+    "procurement of works",
+    "The procurement process starts in May.",
+    "采购程序于五月启动。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "eligible",
+    "ˈelɪdʒəbl",
+    "符合资格的",
+    "eligible countries",
+    "Only eligible firms may bid.",
+    "只有符合资格的企业方可投标。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "qualification",
+    "ˌkwɒlɪfɪˈkeɪʃn",
+    "资格；资质",
+    "qualification criteria",
+    "Check each qualification requirement.",
+    "逐项核查资格要求。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "site visit",
+    "saɪt ˈvɪzɪt",
+    "现场踏勘",
+    "arrange a site visit",
+    "A site visit helps identify risks.",
+    "现场踏勘有助于识别风险。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "clarification",
+    "ˌklærɪfɪˈkeɪʃn",
+    "澄清",
+    "request clarification",
+    "We need clarification on the quantities.",
+    "我们需要澄清工程量。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "amendment",
+    "əˈmendmənt",
+    "修订；修正案",
+    "issue an amendment",
+    "The amendment changes the deadline.",
+    "该修订更改了截止时间。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "technical proposal",
+    "ˈteknɪkl prəˈpəʊzl",
+    "技术方案",
+    "prepare a technical proposal",
+    "Include the schedule in the technical proposal.",
+    "将进度计划列入技术方案。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "submission",
+    "səbˈmɪʃn",
+    "递交；提交",
+    "bid submission",
+    "Late submission may lead to rejection.",
+    "逾期递交可能导致拒标。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "deadline",
+    "ˈdedlaɪn",
+    "截止时间",
+    "extend the deadline",
+    "The deadline is noon on Friday.",
+    "截止时间为周五中午。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "withdrawal",
+    "wɪðˈdrɔːəl",
+    "撤回；撤标",
+    "notice of withdrawal",
+    "Confirm the withdrawal in writing.",
+    "请书面确认撤标。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "substitution",
+    "ˌsʌbstɪˈtjuːʃn",
+    "替换；换标",
+    "bid substitution",
+    "The substitution requires written notice.",
+    "换标需要书面通知。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "modification",
+    "ˌmɒdɪfɪˈkeɪʃn",
+    "修改",
+    "bid modification",
+    "Send the modification before noon.",
+    "请在中午前提交修改内容。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "bid opening",
+    "bɪd ˈəʊpənɪŋ",
+    "开标",
+    "attend the bid opening",
+    "The bid opening starts at ten.",
+    "开标于十点开始。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "confidentiality",
+    "ˌkɒnfɪˌdenʃiˈæləti",
+    "保密；保密性",
+    "maintain confidentiality",
+    "All reviewers must maintain confidentiality.",
+    "所有评审人员均须保密。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "evaluation",
+    "ɪˌvæljuˈeɪʃn",
+    "评审；评标",
+    "bid evaluation",
+    "The evaluation covers technical risks.",
+    "评审涵盖技术风险。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "comparison",
+    "kəmˈpærɪsn",
+    "比较；比选",
+    "comparison of bids",
+    "Use one currency for comparison.",
+    "使用统一货币进行比较。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "currency",
+    "ˈkʌrənsi",
+    "货币；币种",
+    "payment currency",
+    "State the currency of payment.",
+    "注明支付币种。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "deviations",
+    "ˌdiːviˈeɪʃnz",
+    "偏差；偏离项",
+    "material deviations",
+    "List all deviations from the specifications.",
+    "列出与规范不符的所有偏差。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "reservations",
+    "ˌrezəˈveɪʃnz",
+    "保留意见；附加限制条件",
+    "contractual reservations",
+    "The bidder raised two reservations.",
+    "投标人提出了两项保留意见。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "omissions",
+    "əˈmɪʃnz",
+    "遗漏；漏项",
+    "errors and omissions",
+    "Check the price schedule for omissions.",
+    "检查报价表有无漏项。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "arithmetical errors",
+    "ˌærɪθˈmetɪkl ˈerəz",
+    "算术错误",
+    "correct arithmetical errors",
+    "The totals contain arithmetical errors.",
+    "合计金额中存在算术错误。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "award criteria",
+    "əˈwɔːd kraɪˈtɪəriə",
+    "授标标准",
+    "apply the award criteria",
+    "The award criteria are set out below.",
+    "授标标准列示如下。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "standstill period",
+    "ˈstændstɪl ˈpɪəriəd",
+    "授标前等待期",
+    "expiry of the standstill period",
+    "The standstill period ends tomorrow.",
+    "授标前等待期明天结束。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "notification",
+    "ˌnəʊtɪfɪˈkeɪʃn",
+    "通知；通知书",
+    "notification of award",
+    "We received written notification yesterday.",
+    "我们昨天收到了书面通知。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "debriefing",
+    "ˌdiːˈbriːfɪŋ",
+    "评标结果说明",
+    "request a debriefing",
+    "The unsuccessful bidder requested a debriefing.",
+    "未中标的投标人要求说明评标结果。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "performance security",
+    "pəˈfɔːməns sɪˈkjʊərəti",
+    "履约担保",
+    "provide performance security",
+    "The contractor must provide performance security.",
+    "承包商须提供履约担保。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ],
+   [
+    "complaint",
+    "kəmˈpleɪnt",
+    "投诉",
+    "file a complaint",
+    "Submit the complaint in writing.",
+    "请以书面形式提交投诉。",
+    "桥词 · 工程英语公开课 · 2026-12-15"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "道路土方、计量与质量验收",
+  "cards": [
+   [
+    "clearing and grubbing",
+    "ˈklɪərɪŋ ən ˈɡrʌbɪŋ",
+    "清表与除根",
+    "complete clearing and grubbing",
+    "Clearing and grubbing precede earthworks.",
+    "清表与除根在土方施工前进行。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "borrow pit",
+    "ˈbɒrəʊ pɪt",
+    "取土坑；取土场",
+    "an approved borrow pit",
+    "The borrow pit is near the site.",
+    "取土场在工地附近。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "disposal sites",
+    "dɪˈspəʊzl saɪts",
+    "弃土场；弃料场",
+    "designated disposal sites",
+    "Mark the disposal sites on the plan.",
+    "在平面图上标出弃料场。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "roadway excavation",
+    "ˈrəʊdweɪ ˌekskəˈveɪʃn",
+    "路基挖方",
+    "measure roadway excavation",
+    "Roadway excavation starts next week.",
+    "下周开始路基挖方。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "embankment",
+    "ɪmˈbæŋkmənt",
+    "路堤",
+    "construct an embankment",
+    "Inspect the embankment after rain.",
+    "雨后检查路堤。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "ditches",
+    "ˈdɪtʃɪz",
+    "沟渠；边沟",
+    "drainage ditches",
+    "Keep the ditches clear.",
+    "保持边沟畅通。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "subgrade level",
+    "ˈsʌbɡreɪd ˈlevl",
+    "路床顶面标高",
+    "below subgrade level",
+    "Check the subgrade level before paving.",
+    "铺筑前核查路床顶面标高。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "overbreak",
+    "ˈəʊvəbreɪk",
+    "超挖",
+    "excessive overbreak",
+    "Record any overbreak separately.",
+    "单独记录所有超挖量。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "benching",
+    "ˈbentʃɪŋ",
+    "开挖台阶",
+    "benching into a slope",
+    "Benching improves the bond between fills.",
+    "开挖台阶有利于新旧填土结合。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "recompaction",
+    "ˌriːkəmˈpækʃn",
+    "重新压实",
+    "local recompaction",
+    "The repaired area needs recompaction.",
+    "修复区域需要重新压实。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "measurement",
+    "ˈmeʒəmənt",
+    "工程计量",
+    "method of measurement",
+    "Confirm the measurement method.",
+    "确认工程计量方法。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "in plan",
+    "ɪn plæn",
+    "按水平投影；在平面图上",
+    "measured in plan",
+    "The area is measured in plan.",
+    "面积按水平投影计量。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "square metre",
+    "skweə ˈmiːtə",
+    "平方米",
+    "per square metre",
+    "Quote a rate per square metre.",
+    "按每平方米报单价。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "cubic metres",
+    "ˈkjuːbɪk ˈmiːtəz",
+    "立方米",
+    "volume in cubic metres",
+    "Calculate the volume in cubic metres.",
+    "以立方米计算体积。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "average end area method",
+    "ˈævərɪdʒ end ˈeəriə ˈmeθəd",
+    "平均断面法",
+    "use the average end area method",
+    "Use the average end area method for earthworks.",
+    "用平均断面法计算土方量。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "cross sections",
+    "krɒs ˈsekʃnz",
+    "横断面",
+    "original cross sections",
+    "Compare the original and final cross sections.",
+    "比较原始和完工横断面。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "interim payment",
+    "ˈɪntərɪm ˈpeɪmənt",
+    "期中付款",
+    "apply for interim payment",
+    "Submit the records for interim payment.",
+    "提交期中付款所需记录。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "separate measurement",
+    "ˈseprət ˈmeʒəmənt",
+    "单独计量",
+    "require separate measurement",
+    "Does this item require separate measurement?",
+    "此项是否需要单独计量？",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "at his own expense",
+    "ət hɪz əʊn ɪkˈspens",
+    "由其自行承担费用",
+    "repair at his own expense",
+    "The contractor repaired the defect at his own expense.",
+    "承包商自费修复了缺陷。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "deemed to be included",
+    "diːmd tə bi ɪnˈkluːdɪd",
+    "视为已包含",
+    "deemed to be included in the rates",
+    "Haulage is deemed to be included in the rates.",
+    "运输费视为已计入单价。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "sub-base",
+    "ˈsʌb beɪs",
+    "底基层",
+    "sub-base layer",
+    "Inspect the sub-base before covering it.",
+    "覆盖前检查底基层。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "density",
+    "ˈdensəti",
+    "密度",
+    "field density",
+    "Measure the density of the fill.",
+    "测量填料密度。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "relative density",
+    "ˈrelətɪv ˈdensəti",
+    "相对密度",
+    "required relative density",
+    "Report the relative density of the sample.",
+    "报告试样的相对密度。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "compaction",
+    "kəmˈpækʃn",
+    "压实",
+    "degree of compaction",
+    "Check compaction after rolling.",
+    "碾压后检查压实情况。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "layer",
+    "ˈleɪə",
+    "铺筑层；分层",
+    "each layer",
+    "Test each layer separately.",
+    "逐层单独检测。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "in accordance with",
+    "ɪn əˈkɔːdəns wɪð",
+    "按照；依据",
+    "in accordance with the specifications",
+    "Test the material in accordance with the specifications.",
+    "按规范检测材料。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "tolerances",
+    "ˈtɒlərənsɪz",
+    "允许偏差",
+    "permitted tolerances",
+    "The levels are within the specified tolerances.",
+    "标高在规定的允许偏差范围内。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "rectification",
+    "ˌrektɪfɪˈkeɪʃn",
+    "整改；修正",
+    "rectification of defects",
+    "The surface needs rectification.",
+    "该表面需要整改。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "not less than",
+    "nɒt les ðæn",
+    "不小于；至少",
+    "not less than the required value",
+    "The average must be not less than the target.",
+    "平均值不得低于目标值。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ],
+   [
+    "or part thereof",
+    "ɔː pɑːt ðeərˈɒv",
+    "或其不足一个单位的部分",
+    "each lot or part thereof",
+    "Test each lot or part thereof.",
+    "每批均须检测，不足一批也要检测。",
+    "桥词 · 工程英语公开课 · 2026-12-16"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "title": "工程报价与评标调整",
+  "cards": [
+   [
+    "priced Bill of Quantities",
+    "praɪst bɪl əv ˈkwɒntətiz",
+    "已标价工程量清单",
+    "submit the priced Bill of Quantities",
+    "Check the priced Bill of Quantities for missing items.",
+    "核查已标价工程量清单是否漏项。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "unit rates",
+    "ˈjuːnɪt reɪts",
+    "综合或分项单价",
+    "quote unit rates",
+    "Explain how the unit rates were calculated.",
+    "说明各项单价的计算方法。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "average price",
+    "ˈævərɪdʒ praɪs",
+    "平均价格",
+    "calculate the average price",
+    "Compare the average price with our estimate.",
+    "将平均价格与我方估算对比。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "discounts",
+    "ˈdɪskaʊnts",
+    "折扣；优惠",
+    "offer discounts",
+    "Show all discounts in the letter of bid.",
+    "在投标函中列明所有折扣。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "foreign currency",
+    "ˈfɒrən ˈkʌrənsi",
+    "外币",
+    "foreign currency requirements",
+    "List the costs payable in foreign currency.",
+    "列出需以外币支付的费用。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "detailed breakdown",
+    "ˈdiːteɪld ˈbreɪkdaʊn",
+    "详细分项明细",
+    "provide a detailed breakdown",
+    "Attach a detailed breakdown of labour costs.",
+    "附上人工费明细。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "substantiate",
+    "səbˈstænʃieɪt",
+    "用证据证实",
+    "substantiate the amounts",
+    "Use invoices to substantiate the costs.",
+    "用发票佐证费用。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "justify",
+    "ˈdʒʌstɪfaɪ",
+    "说明合理性",
+    "justify the rate",
+    "Can you justify this rate?",
+    "你能说明该单价为何合理吗？",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "provisional sums",
+    "prəˈvɪʒənəl sʌmz",
+    "暂列金额",
+    "exclude provisional sums",
+    "Show provisional sums separately.",
+    "单独列出暂列金额。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "contingencies",
+    "kənˈtɪndʒənsiz",
+    "不可预见事项；预备费",
+    "provision for contingencies",
+    "The estimate includes an allowance for contingencies.",
+    "估算中包含不可预见费。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "financial part",
+    "faɪˈnænʃəl pɑːt",
+    "投标文件的财务报价部分",
+    "open the financial part",
+    "Seal the financial part separately.",
+    "单独密封报价部分。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "substantially responsive",
+    "səbˈstænʃəli rɪˈspɒnsɪv",
+    "实质性响应的",
+    "a substantially responsive bid",
+    "The panel found the bid substantially responsive.",
+    "评审小组认为该投标实质性响应了招标要求。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "threshold",
+    "ˈθreʃhəʊld",
+    "限值；门槛",
+    "above the threshold",
+    "The price exceeds the threshold.",
+    "报价超过限值。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "rectify",
+    "ˈrektɪfaɪ",
+    "纠正；补正",
+    "rectify a discrepancy",
+    "Please rectify the discrepancy in the totals.",
+    "请纠正合计数不一致的问题。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "quantifiable",
+    "ˈkwɒntɪfaɪəbl",
+    "可量化的",
+    "a quantifiable impact",
+    "The delay had a quantifiable cost impact.",
+    "延误造成的成本影响可量化。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "nonmaterial nonconformities",
+    "ˌnɒnməˈtɪəriəl ˌnɒnkənˈfɔːmətiz",
+    "非实质性不符合项",
+    "rectify nonmaterial nonconformities",
+    "The report lists nonmaterial nonconformities.",
+    "报告列明了非实质性不符合项。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "for comparison purposes only",
+    "fə kəmˈpærɪsn ˈpɜːpəsɪz ˈəʊnli",
+    "仅供比较",
+    "adjusted for comparison purposes only",
+    "The figure is for comparison purposes only.",
+    "该数值仅供比较。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "margin of preference",
+    "ˈmɑːdʒɪn əv ˈprefrəns",
+    "评标优惠幅度",
+    "apply a margin of preference",
+    "Check whether a margin of preference applies.",
+    "核查是否适用评标优惠幅度。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "evaluated cost",
+    "ɪˈvæljueɪtɪd kɒst",
+    "经评审的成本",
+    "lowest evaluated cost",
+    "The lowest evaluated cost may differ from the lowest bid price.",
+    "最低评审成本可能与最低投标报价不同。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "most advantageous bid",
+    "məʊst ˌædvənˈteɪdʒəs bɪd",
+    "最有利的投标",
+    "determine the most advantageous bid",
+    "The panel identified the most advantageous bid.",
+    "评审小组确定了最有利的投标。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "maintenance services",
+    "ˈmeɪntənəns ˈsɜːvɪsɪz",
+    "养护服务",
+    "provide maintenance services",
+    "Price the maintenance services separately.",
+    "对养护服务单独报价。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "rehabilitation works",
+    "ˌriːəˌbɪlɪˈteɪʃn wɜːks",
+    "修复工程",
+    "road rehabilitation works",
+    "The rehabilitation works include pavement repairs.",
+    "修复工程包括路面修补。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "emergency works",
+    "ɪˈmɜːdʒənsi wɜːks",
+    "应急工程",
+    "carry out emergency works",
+    "The team completed the emergency works.",
+    "团队完成了应急工程。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "unbalanced",
+    "ʌnˈbælənst",
+    "报价不平衡的",
+    "an unbalanced bid",
+    "The quoted rates appear unbalanced.",
+    "所报单价似乎不平衡。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "front-loaded",
+    "ˌfrʌnt ˈləʊdɪd",
+    "前期项目报价偏高的",
+    "a front-loaded bid",
+    "The payment profile appears front-loaded.",
+    "付款分布似乎偏重前期。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "price analyses",
+    "praɪs əˈnæləsiːz",
+    "价格分析资料",
+    "detailed price analyses",
+    "Submit price analyses for the main items.",
+    "提交主要清单项的价格分析资料。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "scope of works",
+    "skəʊp əv wɜːks",
+    "工程范围",
+    "define the scope of works",
+    "Confirm the scope of works before pricing.",
+    "报价前确认工程范围。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "methodology",
+    "ˌmeθəˈdɒlədʒi",
+    "实施方法；施工方法",
+    "proposed methodology",
+    "Explain the proposed methodology for paving.",
+    "说明拟采用的铺筑方法。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "joint venture",
+    "dʒɔɪnt ˈventʃə",
+    "联合体",
+    "form a joint venture",
+    "Two firms formed a joint venture.",
+    "两家企业组成联合体。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ],
+   [
+    "single entity",
+    "ˈsɪŋɡl ˈentəti",
+    "独立投标实体",
+    "bid as a single entity",
+    "The firm will bid as a single entity.",
+    "该企业将独立投标。",
+    "桥词 · 工程英语公开课 · 2026-12-17"
+   ]
+  ]
+ }
+]
