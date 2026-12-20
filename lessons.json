@@ -1102,5 +1102,833 @@
     "桥词 · 工程英语公开课 · 2026-12-18"
    ]
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "基层材料、摊铺与养护验收",
+  "cards": [
+   [
+    "base course",
+    "beɪs kɔːs",
+    "路面基层",
+    "base course material",
+    "Check the base course before paving.",
+    "铺筑面层前检查基层。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "crushed aggregate",
+    "krʌʃt ˈæɡrɪɡət",
+    "破碎集料",
+    "supply crushed aggregate",
+    "The supplier delivered crushed aggregate.",
+    "供应商运来了破碎集料。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "mineral filler",
+    "ˈmɪnərəl ˈfɪlə",
+    "矿物填料",
+    "add mineral filler",
+    "The mix contains mineral filler.",
+    "混合料中含有矿物填料。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "grading limits",
+    "ˈɡreɪdɪŋ ˈlɪmɪts",
+    "级配界限",
+    "within the grading limits",
+    "The sample falls within the grading limits.",
+    "试样级配在规定范围内。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "sieve",
+    "sɪv",
+    "试验筛",
+    "pass through a sieve",
+    "Weigh the material left on the sieve.",
+    "称量筛上残留的材料。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "coarse aggregate",
+    "kɔːs ˈæɡrɪɡət",
+    "粗集料",
+    "test the coarse aggregate",
+    "Keep the coarse aggregate separate.",
+    "将粗集料单独存放。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "percentage of wear",
+    "pəˈsentɪdʒ əv weə",
+    "磨耗率",
+    "determine the percentage of wear",
+    "Report the percentage of wear after testing.",
+    "试验后报告磨耗率。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "crushed faces",
+    "krʌʃt ˈfeɪsɪz",
+    "破碎面",
+    "particles with crushed faces",
+    "Count the particles with two crushed faces.",
+    "清点有两个破碎面的颗粒。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "liquid limit",
+    "ˈlɪkwɪd ˈlɪmɪt",
+    "液限",
+    "determine the liquid limit",
+    "The laboratory measured the liquid limit.",
+    "试验室测定了液限。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "plasticity index",
+    "plæˈstɪsəti ˈɪndeks",
+    "塑性指数",
+    "calculate the plasticity index",
+    "Subtract the plastic limit from the liquid limit to obtain the plasticity index.",
+    "液限减去塑限即为塑性指数。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "hauling equipment",
+    "ˈhɔːlɪŋ ɪˈkwɪpmənt",
+    "运输设备",
+    "route hauling equipment",
+    "Keep hauling equipment off the soft area.",
+    "运输设备须避开软弱区域。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "rutting",
+    "ˈrʌtɪŋ",
+    "车辙病害",
+    "minimise rutting",
+    "Vary the truck routes to minimise rutting.",
+    "变换卡车行驶路线以减少车辙。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "compacted thickness",
+    "kəmˈpæktɪd ˈθɪknəs",
+    "压实厚度",
+    "check the compacted thickness",
+    "Measure the compacted thickness after rolling.",
+    "碾压后测量压实厚度。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "contiguous to",
+    "kənˈtɪɡjuəs tuː",
+    "紧邻",
+    "contiguous to the kerb",
+    "Inspect the strip contiguous to the kerb.",
+    "检查紧邻路缘石的条带。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "gutters",
+    "ˈɡʌtəz",
+    "路边排水浅沟",
+    "protect the gutters",
+    "Keep loose material out of the gutters.",
+    "防止松散材料落入路边排水浅沟。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "negligence",
+    "ˈneɡlɪdʒəns",
+    "疏忽；过失",
+    "damage due to negligence",
+    "The report links the damage to negligence.",
+    "报告指出损坏与疏忽有关。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "excess moisture",
+    "ɪkˈses ˈmɔɪstʃə",
+    "过多水分",
+    "remove excess moisture",
+    "Aerate the material to remove excess moisture.",
+    "翻晒材料以去除多余水分。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "shoulders",
+    "ˈʃəʊldəz",
+    "路肩",
+    "shape the shoulders",
+    "Roll the shoulders across their full width.",
+    "对路肩进行全宽碾压。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "construction joint",
+    "kənˈstrʌkʃn dʒɔɪnt",
+    "施工缝",
+    "form a construction joint",
+    "Form a construction joint at the end of the shift.",
+    "在当班结束时设置施工缝。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "normal to",
+    "ˈnɔːməl tuː",
+    "垂直于",
+    "normal to the centreline",
+    "Set the joint normal to the road centreline.",
+    "将接缝设置为与道路中线垂直。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "mechanical paver",
+    "məˈkænɪkəl ˈpeɪvə",
+    "机械摊铺机",
+    "use a mechanical paver",
+    "A mechanical paver spread the mixture evenly.",
+    "机械摊铺机将混合料均匀摊开。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "segregation",
+    "ˌseɡrɪˈɡeɪʃn",
+    "混合料离析",
+    "avoid segregation",
+    "Check for segregation during unloading.",
+    "卸料时检查有无离析。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "maximum particle size",
+    "ˈmæksɪməm ˈpɑːtɪkl saɪz",
+    "最大粒径",
+    "specify the maximum particle size",
+    "The drawing specifies the maximum particle size.",
+    "图纸规定了最大粒径。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "optimum moisture content",
+    "ˈɒptɪməm ˈmɔɪstʃə ˈkɒntent",
+    "最佳含水率",
+    "determine the optimum moisture content",
+    "The test established the optimum moisture content.",
+    "试验确定了最佳含水率。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "acceptance criteria",
+    "əkˈseptəns kraɪˈtɪəriə",
+    "验收标准",
+    "meet the acceptance criteria",
+    "The results meet the acceptance criteria.",
+    "结果符合验收标准。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "transverse joints",
+    "trænzˈvɜːs dʒɔɪnts",
+    "横向接缝",
+    "form transverse joints",
+    "Mark the transverse joints on the drawing.",
+    "在图纸上标出横向接缝。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "cut back",
+    "kʌt bæk",
+    "切除至规定部位",
+    "cut back the edge",
+    "Cut back the edge to expose sound material.",
+    "切除边缘直至露出完好材料。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "curing",
+    "ˈkjʊərɪŋ",
+    "养护",
+    "protection and curing",
+    "Begin curing after compaction.",
+    "压实后开始养护。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "polythene sheeting",
+    "ˈpɒlɪθiːn ˈʃiːtɪŋ",
+    "聚乙烯薄膜",
+    "cover with polythene sheeting",
+    "Cover the treated layer with polythene sheeting.",
+    "用聚乙烯薄膜覆盖处理层。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ],
+   [
+    "lapped",
+    "læpt",
+    "搭接的；已搭接",
+    "be lapped at joints",
+    "The sheets were lapped at the joints.",
+    "薄膜在接缝处作了搭接。",
+    "桥词 · 工程英语公开课 · 2026-12-19"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-20",
+  "title": "投标有效期、签署与密封递交",
+  "cards": [
+   [
+    "bid validity",
+    "bɪd vəˈlɪdəti",
+    "投标有效性",
+    "bid validity period",
+    "Check the bid validity period.",
+    "核对投标有效期。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "exceptional circumstances",
+    "ɪkˈsepʃənəl ˈsɜːkəmstænsɪz",
+    "特殊情形",
+    "in exceptional circumstances",
+    "An extension may be requested in exceptional circumstances.",
+    "特殊情况下可申请延期。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "prior to",
+    "ˈpraɪə tuː",
+    "在……之前",
+    "prior to expiry",
+    "Reply prior to expiry.",
+    "请在到期前回复。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "expiration",
+    "ˌekspəˈreɪʃən",
+    "期满",
+    "expiration of the bid validity period",
+    "Check the expiration date on the guarantee.",
+    "核查保函到期日。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "extend",
+    "ɪkˈstend",
+    "延长",
+    "extend the period of validity",
+    "Please extend the validity of the guarantee.",
+    "请延长保函有效期。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "in writing",
+    "ɪn ˈraɪtɪŋ",
+    "以书面形式",
+    "confirm in writing",
+    "Confirm the extension in writing.",
+    "请书面确认延期。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "refuse",
+    "rɪˈfjuːz",
+    "拒绝",
+    "refuse the request",
+    "A bidder may refuse the request.",
+    "投标人可以拒绝该请求。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "bid securing declaration",
+    "bɪd sɪˈkjʊərɪŋ ˌdekləˈreɪʃən",
+    "投标担保声明",
+    "sign a bid securing declaration",
+    "Use the prescribed bid securing declaration.",
+    "请使用规定的投标担保声明。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "demand guarantee",
+    "dɪˈmɑːnd ˌɡærənˈtiː",
+    "见索即付保函",
+    "issue a demand guarantee",
+    "The bank issued a demand guarantee.",
+    "银行开具了见索即付保函。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "unconditional bank guarantee",
+    "ˌʌnkənˈdɪʃənəl bæŋk ˌɡærənˈtiː",
+    "无条件银行保函",
+    "provide an unconditional bank guarantee",
+    "The bidder provided an unconditional bank guarantee.",
+    "投标人提交了无条件银行保函。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "irrevocable",
+    "ɪˈrevəkəbəl",
+    "不可撤销的",
+    "irrevocable letter of credit",
+    "The letter of credit is irrevocable.",
+    "该信用证不可撤销。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "certified check",
+    "ˈsɜːtɪfaɪd tʃek",
+    "保付支票",
+    "submit a certified check",
+    "The bank verified the certified check.",
+    "银行核验了保付支票。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "forfeited",
+    "ˈfɔːfɪtɪd",
+    "被没收的",
+    "may be forfeited",
+    "The security may be forfeited in the specified cases.",
+    "在规定情形下，担保金可能被没收。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "original",
+    "əˈrɪdʒənəl",
+    "正本",
+    "the original bid",
+    "Sign the original in ink.",
+    "用墨水笔签署正本。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "copies",
+    "ˈkɒpiz",
+    "副本",
+    "submit two copies",
+    "Label the copies clearly.",
+    "清楚标明各份副本。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "discrepancy",
+    "dɪˈskrepənsi",
+    "不一致之处",
+    "a discrepancy between versions",
+    "Report any discrepancy between the documents.",
+    "报告文件之间的任何不一致之处。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "prevail",
+    "prɪˈveɪl",
+    "优先适用；以……为准",
+    "the original shall prevail",
+    "In case of discrepancy, the original shall prevail.",
+    "如有不一致，以正本为准。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "indelible ink",
+    "ɪnˈdeləbəl ɪŋk",
+    "不褪色墨水",
+    "write in indelible ink",
+    "Sign the form in indelible ink.",
+    "请用不褪色墨水签署表格。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "authorization",
+    "ˌɔːθəraɪˈzeɪʃən",
+    "授权；授权文件",
+    "written authorization",
+    "Attach the written authorization.",
+    "附上书面授权文件。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "initialed",
+    "ɪˈnɪʃəld",
+    "已简签的",
+    "initialed by the signatory",
+    "Each correction was initialed by the signatory.",
+    "签署人已在每处更正旁简签。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "erasures",
+    "ɪˈreɪʒəz",
+    "擦除痕迹",
+    "check for erasures",
+    "Check the form for erasures.",
+    "检查表格有无擦除痕迹。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "overwriting",
+    "ˌəʊvəˈraɪtɪŋ",
+    "覆盖改写",
+    "avoid overwriting",
+    "Avoid overwriting the figures.",
+    "避免在原数字上直接改写。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "sealed envelopes",
+    "siːld ˈenvələʊps",
+    "密封信封",
+    "separate sealed envelopes",
+    "Place the bids in separate sealed envelopes.",
+    "将投标文件分别装入密封信封。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "inner envelopes",
+    "ˈɪnə ˈenvələʊps",
+    "内层信封",
+    "mark the inner envelopes",
+    "Label both inner envelopes.",
+    "标明两个内层信封的内容。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "misplacement",
+    "ˌmɪsˈpleɪsmənt",
+    "错放；误置",
+    "prevent misplacement",
+    "Clear labels help prevent misplacement.",
+    "清晰的标签有助于避免错放。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "premature opening",
+    "ˈpremətʃə ˈəʊpənɪŋ",
+    "提前启封",
+    "prevent premature opening",
+    "The warning helps prevent premature opening.",
+    "警示语有助于防止提前启封。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "late bids",
+    "leɪt bɪdz",
+    "逾期投标文件",
+    "reject late bids",
+    "The register lists all late bids.",
+    "登记簿列出了所有逾期投标文件。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "unopened",
+    "ʌnˈəʊpənd",
+    "未启封的",
+    "return unopened",
+    "The envelope was returned unopened.",
+    "信封未经启封即被退回。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "written notice",
+    "ˈrɪtən ˈnəʊtɪs",
+    "书面通知",
+    "give written notice",
+    "The bidder sent a written notice of withdrawal.",
+    "投标人发出了书面撤标通知。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ],
+   [
+    "read out",
+    "riːd aʊt",
+    "当众宣读",
+    "read out the names",
+    "Please read out the names of the bidders.",
+    "请当众宣读投标人名称。",
+    "桥词 · 工程英语公开课 · 2026-12-20"
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "title": "资格审查、财务能力与工程业绩",
+  "cards": [
+   [
+    "liquid assets",
+    "ˈlɪkwɪd ˈæsets",
+    "易变现资产",
+    "available liquid assets",
+    "List the liquid assets available for the works.",
+    "列出可用于工程的易变现资产。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "lines of credit",
+    "laɪnz əv ˈkredɪt",
+    "授信额度",
+    "unused lines of credit",
+    "The bank confirmed the unused lines of credit.",
+    "银行确认了尚未使用的授信额度。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "cash flow",
+    "kæʃ fləʊ",
+    "现金流",
+    "cash flow forecast",
+    "Update the cash flow forecast.",
+    "更新现金流预测。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "financial position",
+    "faɪˈnænʃəl pəˈzɪʃən",
+    "财务状况",
+    "sound financial position",
+    "The accounts show a sound financial position.",
+    "账目显示财务状况良好。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "turnover",
+    "ˈtɜːnəʊvə",
+    "营业额",
+    "annual construction turnover",
+    "Report the annual construction turnover.",
+    "申报年度工程营业额。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "audited balance sheets",
+    "ˈɔːdɪtɪd ˈbæləns ʃiːts",
+    "经审计的资产负债表",
+    "submit audited balance sheets",
+    "Attach the audited balance sheets.",
+    "附上经审计的资产负债表。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "financial statements",
+    "faɪˈnænʃəl ˈsteɪtmənts",
+    "财务报表",
+    "annual financial statements",
+    "Submit the latest financial statements.",
+    "提交最新财务报表。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "profitability",
+    "ˌprɒfɪtəˈbɪləti",
+    "盈利能力",
+    "assess profitability",
+    "The review covers profitability.",
+    "审查涵盖盈利能力。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "current commitments",
+    "ˈkʌrənt kəˈmɪtmənts",
+    "现有合同义务",
+    "list current commitments",
+    "Allow for current commitments when estimating available funds.",
+    "估算可用资金时须考虑现有合同义务。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "eligibility",
+    "ˌelɪdʒəˈbɪləti",
+    "投标资格",
+    "eligibility requirements",
+    "Check eligibility before preparing the bid.",
+    "编标前核查投标资格。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "pending litigation",
+    "ˈpendɪŋ ˌlɪtɪˈɡeɪʃən",
+    "未决诉讼",
+    "disclose pending litigation",
+    "Disclose any pending litigation.",
+    "披露所有未决诉讼。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "litigation history",
+    "ˌlɪtɪˈɡeɪʃən ˈhɪstəri",
+    "诉讼记录",
+    "review litigation history",
+    "The form requests the firm's litigation history.",
+    "表格要求填写企业诉讼记录。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "non-performance",
+    "ˌnɒn pəˈfɔːməns",
+    "未履约",
+    "contract non-performance",
+    "Explain the reasons for non-performance.",
+    "说明未履约的原因。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "terminated",
+    "ˈtɜːmɪneɪtɪd",
+    "已终止的",
+    "terminated contracts",
+    "List any contracts terminated early.",
+    "列出提前终止的合同。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "settled",
+    "ˈsetld",
+    "已解决的",
+    "settled disputes",
+    "The parties settled the dispute.",
+    "双方解决了争议。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "disputes",
+    "dɪˈspjuːts",
+    "争议",
+    "resolve disputes",
+    "Record all unresolved disputes.",
+    "记录所有尚未解决的争议。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "arbitration",
+    "ˌɑːbɪˈtreɪʃən",
+    "仲裁",
+    "refer a dispute to arbitration",
+    "The parties agreed to arbitration.",
+    "双方同意仲裁。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "suspension",
+    "səˈspenʃən",
+    "暂停；暂时中止",
+    "period of suspension",
+    "State the period of suspension.",
+    "注明暂停期限。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "conflict of interest",
+    "ˈkɒnflɪkt əv ˈɪntrəst",
+    "利益冲突",
+    "declare a conflict of interest",
+    "Report any potential conflict of interest.",
+    "报告任何潜在利益冲突。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "debarment",
+    "dɪˈbɑːmənt",
+    "取消投标资格；禁入",
+    "debarment period",
+    "Check the end date of the debarment period.",
+    "核查禁入期的截止日期。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "general construction experience",
+    "ˈdʒenərəl kənˈstrʌkʃən ɪkˈspɪəriəns",
+    "一般施工业绩",
+    "demonstrate general construction experience",
+    "List contracts that demonstrate general construction experience.",
+    "列出可证明一般施工业绩的合同。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "specific experience",
+    "spəˈsɪfɪk ɪkˈspɪəriəns",
+    "专项经验",
+    "specific experience in road works",
+    "Describe your specific experience in road works.",
+    "说明道路工程方面的专项经验。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "prime contractor",
+    "praɪm kənˈtræktə",
+    "主承包商",
+    "act as prime contractor",
+    "The firm acted as prime contractor.",
+    "该企业担任主承包商。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "management contractor",
+    "ˈmænɪdʒmənt kənˈtræktə",
+    "管理承包商",
+    "role of management contractor",
+    "The firm served as management contractor.",
+    "该企业担任管理承包商。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "key activities",
+    "kiː ækˈtɪvətiz",
+    "关键施工活动",
+    "experience in key activities",
+    "Identify the key activities completed by each partner.",
+    "列明各成员完成的关键施工活动。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "substantially completed",
+    "səbˈstænʃəli kəmˈpliːtɪd",
+    "已实质完工的",
+    "substantially completed works",
+    "The works were substantially completed in June.",
+    "工程于六月实质完工。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "similar contracts",
+    "ˈsɪmələ ˈkɒntrækts",
+    "类似合同",
+    "experience in similar contracts",
+    "Provide details of similar contracts.",
+    "提供类似合同的详细资料。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "specialized subcontractors",
+    "ˈspeʃəlaɪzd ˌsʌbkənˈtræktəz",
+    "专业分包商",
+    "proposed specialized subcontractors",
+    "List the proposed specialized subcontractors.",
+    "列出拟采用的专业分包商。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "personnel",
+    "ˌpɜːsəˈnel",
+    "人员",
+    "key personnel",
+    "Attach the qualifications of key personnel.",
+    "附上关键人员的资质证明。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ],
+   [
+    "equipment",
+    "ɪˈkwɪpmənt",
+    "设备",
+    "construction equipment",
+    "Confirm the availability of construction equipment.",
+    "确认施工设备可供使用。",
+    "桥词 · 工程英语公开课 · 2026-12-21"
+   ]
+  ]
  }
 ]
